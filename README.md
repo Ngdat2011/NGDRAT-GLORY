@@ -1,0 +1,1 @@
+# NGDRAT-GLORY
